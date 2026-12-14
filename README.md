@@ -6,7 +6,7 @@
 
 Helping organizations turn technology and AI into measurable business value, and building products that do the same.
 
-20+ years in IT consulting, including 15+ in leadership roles as a technology and business executive, strategist and enterprise architect: process alignment, technology rationalization, IT strategy and M&A integration in insurance, energy, banking, healthcare, manufacturing and non-profit.
+20+ years in IT consulting, including 15+ in leadership roles as a technology and business executive, strategist and enterprise architect, delivering $20M+ in client savings through process alignment, technology rationalization, IT strategy and M&A integration in insurance, energy, banking, healthcare, manufacturing and non-profit.
 
 90+ enterprise implementations: 75+ across the Microsoft stack, at both enterprise and SMB level, and 15+ in open source.
 
